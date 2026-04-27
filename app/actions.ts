@@ -9,6 +9,7 @@ import { s3 } from "./s3Config";
 
 const supabase = createClient(process.env.SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
 
+
 export const fetchData = async () => {
 
     const { data, error } = await supabase
